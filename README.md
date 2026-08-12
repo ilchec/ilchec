@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Ilia 👋
 
-<!--
-**ilchec/ilchec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🏗️ Associate Architect @ Capgemini
 
-Here are some ideas to get you started:
+☁️ Salesforce Architect & Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 Passionate about Software Architecture and DevOps
+
+🧱 Building scalable solutions, sharing knowledge, and continuously learning.
+
+## Tech
+
+Salesforce • Apex • LWC • Agentforce • GitHub • CI/CD
